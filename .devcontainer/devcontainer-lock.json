@@ -1,9 +1,9 @@
 {
   "features": {
-    "ghcr.io/centralnicgroup-opensource/rtldev-middleware-devcontainer-features/devbase:2": {
-      "version": "2.1.1",
-      "resolved": "ghcr.io/centralnicgroup-opensource/rtldev-middleware-devcontainer-features/devbase@sha256:0bc8468c7bddfde76f5bcc6010b294af827e9fb0a472387de7bbc9b67403fb53",
-      "integrity": "sha256:0bc8468c7bddfde76f5bcc6010b294af827e9fb0a472387de7bbc9b67403fb53",
+    "ghcr.io/centralnicgroup-opensource/rtldev-middleware-devcontainer-features/devbase:3": {
+      "version": "3.0.0",
+      "resolved": "ghcr.io/centralnicgroup-opensource/rtldev-middleware-devcontainer-features/devbase@sha256:8ff1c4f854d8ca26c258e197a82212a8530922e3222925b174123b50bd8115e7",
+      "integrity": "sha256:8ff1c4f854d8ca26c258e197a82212a8530922e3222925b174123b50bd8115e7",
       "dependsOn": [
         "ghcr.io/devcontainers/features/node:2",
         "ghcr.io/devcontainers/features/github-cli:1"
