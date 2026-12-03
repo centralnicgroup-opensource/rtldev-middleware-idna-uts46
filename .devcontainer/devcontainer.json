@@ -42,7 +42,7 @@
     // as two Features under the spec's equality rule, so Node would install
     // twice into the same nvm path. A repository that genuinely needs another
     // major raises it against devbase.
-    "ghcr.io/centralnicgroup-opensource/rtldev-middleware-devcontainer-features/devbase:2": {}
+    "ghcr.io/centralnicgroup-opensource/rtldev-middleware-devcontainer-features/devbase:3": {}
   },
 
   // No "customizations" block on purpose: devbase contributes the whole shared

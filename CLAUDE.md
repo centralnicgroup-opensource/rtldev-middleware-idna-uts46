@@ -61,7 +61,7 @@ pnpm test:coverage    # c8 HTML report; posttest:coverage then serves it with vi
 - **Supply chain:** `minimumReleaseAge: 1440` in `pnpm-workspace.yaml` is enforced
   workspace-wide — wait out a red build rather than lowering it.
 - **Devcontainer:** the frame is in `.devcontainer/`; the shared behaviour comes from the
-  `devbase` devcontainer Feature (`devbase:2`). Never fork its scripts into this repository.
+  `devbase` devcontainer Feature (`devbase:3`). Never fork its scripts into this repository.
 - **Runtime version policy:** `engines.node` `^24.15.0 || ^26.0.0` and
   `devEngines.packageManager` pnpm `^11.0.0` in `package.json`.
 
