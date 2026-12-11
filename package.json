@@ -76,7 +76,7 @@
     "prettier": "^3.10.2",
     "rollup": "^4.70.2",
     "rollup-plugin-bundle-size": "^1.0.3",
-    "semantic-release": "^25.0.9",
+    "semantic-release": "^26.0.2",
     "terser": "^5.51.4",
     "vite": "^8.4.2"
   },
